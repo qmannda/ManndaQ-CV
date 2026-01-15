@@ -1,0 +1,52 @@
+body {
+  background-color: rgb(88, 13, 88);
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  background-color: rgb(88, 13, 88);
+  color: white;
+  height: 65px;
+  padding-top: 20px;
+  position: relative;
+}
+
+.bttns {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.name {
+  margin-right: 60px;
+}
+
+.container1 {
+  background: #691069;
+  background: radial-gradient(
+    circle,
+    rgba(105, 16, 105, 1) 0%,
+    rgba(252, 70, 237, 1) 100%
+  );
+  border-radius: 25px;
+  margin: 20px 175px;
+
+  display: flex;
+  justify-content: center;
+  color: white;
+  gap: 20px;
+  height: 480px;
+  width: 1000px;
+}
+
+.home {
+  margin: 60px;
+  height: 350px;
+  width: 400px;
+}
+
+.MyFace {
+  height: 300px;
+  margin: 50px;
+}
