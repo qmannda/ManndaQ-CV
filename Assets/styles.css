@@ -17,6 +17,7 @@ header {
   display: flex;
   justify-content: space-around;
   gap: 30px;
+  font-family: "ABeeZee", sans-serif;
 }
 
 .name {
@@ -37,7 +38,8 @@ header {
 }
 
 .intro {
-  font-family: "ABeeZee", sans-serif;
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
 }
 
 .container1 {
@@ -59,7 +61,7 @@ header {
 }
 
 .home {
-  margin: 60px;
+  margin: 120px 60px 60px 60px;
   height: 350px;
   width: 400px;
 }
@@ -76,7 +78,47 @@ header {
   margin: 65px 350px;
 }
 
+.container2 {
+  font-family: "Playfiar display", serif;
+}
+
 .info {
+  font-family: "Montserrat", sans-serif;
   display: block;
   text-align: justify;
+  margin-top: 20px;
+}
+
+.Projects {
+  height: 400px;
+}
+
+.btn {
+  color: white;
+}
+
+.card-body {
+  background: #bd4fbd;
+  background: radial-gradient(
+    circle,
+    rgba(189, 79, 189, 1) 0%,
+    rgba(105, 16, 105, 1) 100%
+  );
+}
+
+.card-text {
+  color: white;
+}
+
+.d-flex {
+  margin-top: 20px;
+}
+.ProIntro {
+  text-align: center;
+  font-family: "Playfiar display", serif;
+}
+
+.expo {
+  margin-bottom: 30px;
+  font-family: "Montserrat", sans-serif;
 }
