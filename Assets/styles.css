@@ -20,7 +20,7 @@ header {
   font-family: "ABeeZee", sans-serif;
 }
 
-.name {
+.logo {
   margin-right: 60px;
   font-family: "Satisfy", curvise;
   font-weight: 400;
@@ -61,7 +61,7 @@ header {
 }
 
 .home {
-  margin: 120px 60px 60px 60px;
+  margin: 75px 60px 60px 60px;
   height: 350px;
   width: 400px;
 }
@@ -79,7 +79,8 @@ header {
 }
 
 .container2 {
-  font-family: "Playfiar display", serif;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
 }
 
 .info {
@@ -90,7 +91,7 @@ header {
 }
 
 .Projects {
-  height: 400px;
+  height: 700px;
 }
 
 .btn {
@@ -108,17 +109,90 @@ header {
 
 .card-text {
   color: white;
+  font-family: "Montserrat", sans-serif;
 }
 
 .d-flex {
   margin-top: 20px;
 }
+
 .ProIntro {
   text-align: center;
-  font-family: "Playfiar display", serif;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
 }
 
 .expo {
   margin-bottom: 30px;
   font-family: "Montserrat", sans-serif;
+}
+
+.container3 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  margin-top: 40px;
+}
+
+h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+}
+
+.connect1 {
+  color: white;
+  width: 550px;
+  padding: 20px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.source {
+  font-family: sans-serif;
+}
+
+.connect2 {
+  padding: 15px 20px;
+  border: 1px solid white;
+  box-shadow: 0px 20px 60px rgba(65, 50, 100, 0.08);
+  border-radius: 15px;
+  margin-bottom: 30px;
+  width: 400px;
+}
+
+input {
+  padding: 16px;
+  border: 1px solid rgba(39, 33, 66, 0.5);
+  width: 95%;
+  font-size: 16px;
+  border-radius: 15px;
+  line-height: 20px;
+  color: #272044;
+  margin: 10px;
+}
+
+textarea {
+  padding: 16px;
+  border: 1px solid rgba(39, 33, 66, 0.5);
+  width: 95%;
+  font-size: 16px;
+  border-radius: 15px;
+  line-height: 20px;
+  color: #272044;
+  margin: 10px;
+  height: 250px;
+}
+
+.letsConnect {
+  font-family: "DM Serif Display", serif;
+  font-size: 52px;
+}
+
+.form {
+  border: 10%;
+  border-radius: 5px;
+  border-color: white;
 }
