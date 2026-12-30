@@ -5,23 +5,23 @@ body {
 
 header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-around;
-  background-color: rgb(189, 79, 189);
+  align-items: center;
+  gap: 10px;
+  background-color: rgb(142, 21, 142);
   color: white;
-  height: 65px;
-  padding-top: 20px;
+  padding: 12px 16px;
   position: relative;
 }
 
 .bttns {
   display: flex;
-  justify-content: space-around;
-  gap: 30px;
+  justify-content: center;
   font-family: "ABeeZee", sans-serif;
 }
 
 .logo {
-  margin-right: 60px;
   font-family: "Satisfy", curvise;
   font-weight: 400;
   font-size: x-large;
@@ -29,17 +29,18 @@ header {
 
 .greeting {
   font-family: "Playfiar display", serif;
-  font-size: 55px;
+  font-size: clamp(34px, 5vw, 55px)
 }
 
 .MQini {
+  display: block;
   font-style: italic;
   font-weight: 500;
 }
 
 .intro {
   font-family: "Montserrat", sans-serif;
-  font-size: 24px;
+  font-size: clamp(18px, 2.5vw, 24px)
 }
 
 .container1 {
@@ -50,38 +51,37 @@ header {
     rgba(105, 16, 105, 1) 100%
   );
   border-radius: 25px;
-  margin: 20px 175px;
+  margin: 20px auto;
+  padding: 30px 20px;
 
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
+  align-items: center;
   color: white;
-  gap: 20px;
-  height: 480px;
-  width: 1000px;
+  gap: 40px;
+  width: calc(100% - 32);
+  max-width: 1000px;
 }
 
 .home {
-  margin: 75px 60px 60px 60px;
-  height: 350px;
-  width: 400px;
+  flex: 1 1 300px;
+  max-width: 420px;
+  text-align: center;
 }
 
 .MyFace {
-  height: 430px;
-  margin: 50px;
-}
-
-@media (max-width: 576px) {
-  .MyFace {
-    max-height: 300px;
-  }
+  width: 100%;
+  max-width: 360px;
+  height: auto;
 }
 
 .about {
   color: white;
   text-align: center;
-  justify-content: center;
-  margin: 65px 350px;
+  max-width: 700px;
+  margin: 65px auto;
+  padding: 0 20px;
 }
 
 .container2 {
@@ -92,12 +92,15 @@ header {
 .info {
   font-family: "Montserrat", sans-serif;
   display: block;
-  text-align: justify;
+  text-align: center;
   margin-top: 20px;
 }
 
-.Projects {
-  height: 700px;
+.card img {
+  width: 100%;
+  aspect-ratio: 16 /10;
+  object-fit: cover;
+  object-position: top;
 }
 
 .btn {
@@ -135,9 +138,13 @@ header {
 
 .container3 {
   display: flex;
-  flex-direction: row;
-  justify-content: space-evenly;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
   margin-top: 40px;
+  padding: 0 16px;
+  text-align: center;
 }
 
 h3 {
@@ -147,8 +154,9 @@ h3 {
 
 .connect1 {
   color: white;
-  width: 550px;
-  padding: 20px;
+  width: 100%;
+  max-width: 550px;
+  padding: 20px 0;
 }
 
 a {
@@ -158,13 +166,35 @@ a {
 
 .source {
   font-family: sans-serif;
+  overflow-wrap: anywhere;
 }
 
 .letsConnect {
   font-family: "DM Serif Display", serif;
-  font-size: 52px;
+  font-size: clamp(36px, 7vw, 52px);
 }
 
 .MyFace2 {
-  height: 480px;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .container1 {
+    flex-direction: column;
+  }
+  
+  .home {
+    flex: none;
+    width: 100%
+  }
+  
+  .MyFace {
+    max-height: 260px;
+  }
+
+  .MyFace2 {
+    max-width: 260px;
+  }
 }
